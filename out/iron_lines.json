@@ -1,0 +1,71 @@
+{
+ "survey": "NHANES August 2021 - August 2023",
+ "people": 1676,
+ "weight": "WTPH2YR",
+ "added_by_new_line_millions": 16.0,
+ "percent": {
+  "low in iron, old line": {
+   "est": 26.4,
+   "lo": 24.1,
+   "hi": 28.8,
+   "se": 1.11,
+   "n": 1676
+  },
+  "low in iron, new line": {
+   "est": 47.0,
+   "lo": 43.7,
+   "hi": 50.2,
+   "se": 1.52,
+   "n": 1676
+  },
+  "low in iron, old line, ages 12-19": {
+   "est": 28.8,
+   "lo": 24.5,
+   "hi": 33.1,
+   "se": 2.02,
+   "n": 459
+  },
+  "low in iron, new line, ages 12-19": {
+   "est": 58.0,
+   "lo": 52.6,
+   "hi": 63.3,
+   "se": 2.52,
+   "n": 459
+  },
+  "low in iron and anemic, old line": {
+   "est": 10.6,
+   "lo": 9.1,
+   "hi": 12.0,
+   "se": 0.69,
+   "n": 1676
+  },
+  "low in iron and anemic, new line": {
+   "est": 12.6,
+   "lo": 11.0,
+   "hi": 14.3,
+   "se": 0.78,
+   "n": 1676
+  },
+  "low in iron and anemic, old line, Black women": {
+   "est": 19.3,
+   "lo": 13.8,
+   "hi": 24.8,
+   "se": 2.58,
+   "n": 244
+  },
+  "low in iron and anemic, new line, Black women": {
+   "est": 28.0,
+   "lo": 21.9,
+   "hi": 34.2,
+   "se": 2.89,
+   "n": 244
+  },
+  "NOT anemic, among those only the new line counts": {
+   "est": 90.0,
+   "lo": 85.6,
+   "hi": 94.3,
+   "se": 2.03,
+   "n": 358
+  }
+ }
+}
